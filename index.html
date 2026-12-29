@@ -18,16 +18,17 @@ iframe{width:100%;height:100%;border:0;border-radius:38px;background:#fff;displa
 <div class="row" id="size" role="group" aria-label="Preview size"><button data-s="" aria-pressed="true">Phone</button><button data-s="wide" aria-pressed="false">Wide screen</button></div>
 <h2>Jump to a screen</h2><div class="row" id="jump"></div>
 <details open><summary>What is real in this preview</summary><ul>
-<li><b>Works for real:</b> every screen and button, adding and changing dreams, milestones, the obstacle journey with approval and follow-up, photos, version history, the monthly look back, choosing which memories relate to a question, and the check that rejects unconfirmed web results.</li>
+<li><b>Works for real:</b> every screen and button, adding and changing dreams, milestones, the obstacle journey with approval and follow-up, photos, version history, the monthly look back, money tracking, savings for each dream, the home-buying sums, choosing which memories relate to a question, and the check that rejects unconfirmed web results.</li>
 <li><b>Really calculated:</b> birth charts, planet positions, moon phases and numerology. Enter any birth details to test them.</li>
 <li><b>Example answers:</b> the strategist has hand-written answers for Maya’s bakery and the suggested questions. It is not a live AI here, and says so when it has no answer.</li>
-<li><b>Recorded:</b> the opportunity search replays one real search from 29 December 2026.</li>
+<li><b>Real links:</b> every money lesson, video and guide goes to a real outside source, checked on 29 December 2026.</li>
+<li><b>Recorded:</b> the opportunity search replays one real search from 29 December 2026. The video search shows checked examples for the bakery.</li>
 <li><b>Not switched on:</b> accounts, payments and phone reminders. They are written, but need live services.</li>
 <li><b>Not kept:</b> anything you type stays on your screen and goes when you close or reload the page. Nothing is sent or stored.</li>
 <li><b>Not built yet:</b> letters to your future self and shared dreams.</li></ul></details>
 <h2>A good five-minute path</h2><p class="soft">Open the obstacle, say the samples did not work, compare the new routes, approve one, then see it appear in the dream and the journey.</p></aside>
 <div id="stage"><div id="phone"><iframe id="f" src="app/index.html#today" title="Unfold app"></iframe></div></div></div>
-<script>{if(innerWidth<821)document.querySelector('details').open=false;const L=[['today','Today'],['dreams','Dreams'],['goal-bakery','A dream'],['obstacle-orders','An obstacle'],['talk','Strategist'],['radar','Opportunities'],['capture','Capture'],['journey','Journey'],['month','Month in review'],['cosmic','Cosmic blueprint'],['you','Memory and privacy'],['new','New dream'],['plus','Unfold Plus']],f=document.getElementById('f'),j=document.getElementById('jump');
+<script>{if(innerWidth<821)document.querySelector('details').open=false;const L=[['today','Today'],['dreams','Dreams'],['goal-bakery','A dream'],['obstacle-orders','An obstacle'],['talk','Strategist'],['radar','Opportunities'],['capture','Capture'],['journey','Journey'],['month','Month in review'],['money','Your money'],['learn','Money lessons'],['home','Buying a home'],['cosmic','Cosmic blueprint'],['you','Memory and privacy'],['new','New dream'],['plus','Unfold Plus']],f=document.getElementById('f'),j=document.getElementById('jump');
 j.innerHTML=L.map(([k,l])=>`<button data-k="${k}">${l}</button>`).join('');j.onclick=e=>{const b=e.target.closest('button');if(b){f.src='about:blank';setTimeout(()=>f.src='app/index.html#'+b.dataset.k,30)}};
 document.getElementById('size').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.getElementById('phone').className=b.dataset.s;for(const x of e.currentTarget.children)x.setAttribute('aria-pressed',x===b)};
 const h=location.hash.slice(1);if(L.some(x=>x[0]===h))f.src='app/index.html#'+h}</script></body></html>
